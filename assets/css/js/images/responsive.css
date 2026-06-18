@@ -1,0 +1,26 @@
+@media (max-width: 768px) {
+#nav{
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.1);
+    padding: 10px;
+}
+.menu-bar{
+    background-color: transparent;
+    border: none;
+}
+.offcanvas{
+    max-width: 70%;
+}
+.container{
+    width: 100%;
+}
+#cards .container{
+    width: 100%;
+}
+#hero .container{
+    text-align: center;
+}
+#cards .container{
+    text-align: center;
+}
+
+}
